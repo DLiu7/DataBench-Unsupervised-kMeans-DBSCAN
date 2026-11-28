@@ -16,7 +16,7 @@ Division of Labor:
 
  
 Daniel
--
+- Tasks 1 through 5 in CS439_KM_CQ_Group[5].ipynb
 
 
 Milan
