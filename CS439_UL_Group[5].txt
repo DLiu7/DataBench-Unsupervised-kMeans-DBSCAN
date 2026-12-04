@@ -4,12 +4,17 @@ Libraries Used:
 - matplotlib
 - PIL
 - sklearn
+- seaborn
 
 Modules Used:
 - pyplot
 - Image
 - pathlib
 - KMeans
+- StandardScaler
+- NearestNeighbors
+- DBSCAN
+- PCA
 
 
 Division of Labor:
@@ -20,7 +25,7 @@ Daniel
 
 
 Milan
-- 
+- Tasks 1 and 2 in CS439_DBSCAN_SA_Group[5].ipynb
 
 Alban
 - 
